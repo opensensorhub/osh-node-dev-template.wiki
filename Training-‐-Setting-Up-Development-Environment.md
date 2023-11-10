@@ -13,7 +13,7 @@ APIs supported:
 * v1.4 Sensor Web Enablement
 * v2.0 Sensor Web Enablement, Sensor Web API, and SensorThings API
 
-### Setting Up OpenSensorHub SDK
+## Setting Up OpenSensorHub SDK
 1. Choose version to develop against
 2. Clone respective branch from GitHub repository
 * v1.4:
