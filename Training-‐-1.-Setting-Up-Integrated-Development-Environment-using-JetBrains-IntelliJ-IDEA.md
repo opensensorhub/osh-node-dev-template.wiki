@@ -109,7 +109,7 @@ Set the appropriate Java version
 
 ![step17](https://github.com/opensensorhub/osh-node-dev-template/assets/135364586/5b656327-5bfe-48a3-a98f-32271724b374)
 
-## Select and Run Build Configuration
+### Select and Run Build Configuration
 
 ![step18](https://github.com/opensensorhub/osh-node-dev-template/assets/135364586/5318c2fc-f965-4c18-9edd-abf602dc49a6)
 
