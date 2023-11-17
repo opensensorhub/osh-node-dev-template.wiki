@@ -1,6 +1,6 @@
 ## Requirements
 * Java Programming Language: Entry Level Experience
-* Lab 2 complete
+* Training 2 complete
 
 ## Create Sensor Module from sensorhub-driver-template
 
